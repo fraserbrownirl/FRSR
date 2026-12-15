@@ -2,6 +2,8 @@
 
 Read [company.md](company.md) before adding or editing a project.
 
+Portfolio status and go-to-market focus: see [portfolio.md](portfolio.md). Blank repo guidance files (North Star top section for AGENTS.md, STRATEGY.md, LOG.md): [templates/repo/](templates/repo/).
+
 ## What this repo is
 
 A **catalog**, not product code. Each project lives in its own GitHub repo. This repo holds studio metadata: classification, public links, headline copy, and agent query rules.
