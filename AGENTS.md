@@ -2,7 +2,7 @@
 
 Read [company.md](company.md) before adding or editing a project.
 
-Portfolio status and go-to-market focus: see [portfolio.md](portfolio.md). Blank repo guidance files (ATLAS.md with the North Star, STRATEGY.md, LOG.md, plus a one-line AGENTS.md pointer): [templates/repo/](templates/repo/).
+Portfolio status and go-to-market focus: see [portfolio.md](portfolio.md). Blank repo guidance files (ATLAS.md with the North Star, GTM.md, LOG.md, plus a one-line AGENTS.md pointer): [templates/repo/](templates/repo/).
 
 ## What this repo is
 
