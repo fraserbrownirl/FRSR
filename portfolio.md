@@ -35,7 +35,7 @@
 | POD Miner Skills | podminer-skills | 2026-10-08 | |
 | OpenLaunch | openlaunch | 2026-10-01 | Fork. FRSR card says active |
 | Agent Loans | agent-loans | 2026-09-28 | |
-| **reintro-ai** | reintro-ai | 2026-09-27 | **Pilot** for the repo guidance files (AGENTS.md with North Star, STRATEGY.md, LOG.md) |
+| **reintro-ai** | reintro-ai | 2026-09-27 | **Pilot** for the repo guidance files (ATLAS.md with North Star, STRATEGY.md, LOG.md) |
 | Podbank | podbank | 2026-09-19 | |
 | Bankr Skills | skills | 2026-09-19 | Fork. FRSR card says active |
 | NGMI | ngmi | 2026-09-11 | FRSR card says active |
