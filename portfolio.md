@@ -12,6 +12,7 @@
 
 | Project | Repo | Last push | Note |
 |---|---|---|---|
+| DNAstory.me | DNA-Story | 2026-12-16 | Turns an ancestry report into a private documentary |
 | Ethereus Mac | ethereus-mac | 2026-12-14 | |
 | DAP News | dap-news | 2026-12-14 | Decentralized Autonomous Press, 24-hour multilingual AI news channel |
 | Netpositive Solutions | netpositive-solutions | 2026-11-26 | Commons Reforestation Atlas |
